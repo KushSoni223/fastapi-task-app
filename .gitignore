@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+*.pem
+
+# --- Backend (Python) ---
+Backend/venv/
+Backend/.env
+Backend/.env.*
+Backend/**/__pycache__/
+Backend/**/*.py[cod]
+Backend/.pytest_cache/
+Backend/.mypy_cache/
+Backend/.ruff_cache/
+
+# --- Frontend (Expo / React Native) ---
+Frontend/node_modules/
+Frontend/.expo/
+Frontend/dist/
+Frontend/web-build/
+Frontend/expo-env.d.ts
+Frontend/.kotlin/
+Frontend/*.orig.*
+Frontend/*.jks
+Frontend/*.p8
+Frontend/*.p12
+Frontend/*.key
+Frontend/*.mobileprovision
+Frontend/.metro-health-check*
+Frontend/npm-debug.*
+Frontend/yarn-debug.*
+Frontend/yarn-error.*
+Frontend/.env*.local
+Frontend/*.tsbuildinfo
+Frontend/ios/
+Frontend/android/
